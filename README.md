@@ -16,6 +16,8 @@ a minimalist theme collection, inspired by a blend of gothic and emo aesthetics 
 
 <img src="./assets/nyxvamp-radiance.png" />
 
+4. **jhujuba**: pink-tinted mid-dark theme, sweeter than veil.
+
 ## usage
 
 > [!IMPORTANT]
@@ -43,11 +45,15 @@ a minimalist theme collection, inspired by a blend of gothic and emo aesthetics 
   ```
 - **obsidian** (very dark theme for focused nighttime sessions)
   ```
-  #000A0F,#F8F8FA,#F28FAD,#000A0F,#1E1E20,#C0C0CE,#F28FAD,#D78284,#000A0F,#C0C0CE
+  #000A0F,#F8F8FA,#D7BA7D,#000A0F,#1E1E20,#C0C0CE,#D7BA7D,#D78284,#000A0F,#C0C0CE
   ```
 - **radiance** (optimized light theme with excellent contrast)
   ```
-  #F7F7FF,#1E1E2E,#9655FF,#E8E8F0,#D8D8E0,#1E1E2E,#9655FF,#DC143C,#F7F7FF,#1E1E2E
+  #F7F7FF,#1E1E2E,#7743CC,#E8E8F0,#D8D8E0,#1E1E2E,#7743CC,#DC143C,#F7F7FF,#1E1E2E
+  ```
+- **jhujuba** (pink-tinted mid-dark theme, sweeter than veil)
+  ```
+  #392735,#EDD7E4,#EEA2D4,#392735,#64485E,#EDD7E4,#EEA2D4,#F2798F,#392735,#EDD7E4
   ```
 
 ## contribution
